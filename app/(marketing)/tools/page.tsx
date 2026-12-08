@@ -16,9 +16,9 @@ const tools = [
   {
     slug: "ad-audit",
     title: "Ad Audit",
-    eyebrow: "Free · 5 minutes",
+    eyebrow: "Free · Waitlist",
     description:
-      "Connect Meta and Google. We surface 90 days of wastage, quick wins, and benchmarks against your vertical.",
+      "Built only on your real data: the tracking on your site, the ads you're running, and your accounts with read-only access.",
     status: "Coming soon",
   },
   {
